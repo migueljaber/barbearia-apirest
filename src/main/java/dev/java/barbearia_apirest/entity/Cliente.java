@@ -20,11 +20,17 @@ public class Cliente {
     @Setter(AccessLevel.NONE)
     private Long id;
 
+    @Column(nullable = false)
     private String nome;
+
+    @Column(nullable = false)
     private String telefone;
+
+    @Column(nullable = false)
     private String email;
 
     @Setter(AccessLevel.NONE)
+    @Column(nullable = false)
     private LocalDateTime dataCadastro;
 
     @PrePersist
